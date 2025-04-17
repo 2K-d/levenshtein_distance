@@ -1,0 +1,16 @@
+name = "levenshtein_distance"
+description = "Implementation of levenshtein distance."
+version = "0.1.0-dev"
+
+authors = ["vr"]
+maintainers = ["vr <rouxv894@gmail.com>"]
+maintainers-logins = ["2K-d"]
+licenses = "MIT"
+website = ""
+tags = ["levenshtein", "distance", "algorithm"]
+
+[[actions]]
+type = "test"
+directory = "tests"
+command = ["alr", "run"]
+

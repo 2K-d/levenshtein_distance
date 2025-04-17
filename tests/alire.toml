@@ -1,0 +1,24 @@
+name = "tests"
+description = "Test the library"
+version = "0.1.0-dev"
+
+authors = ["vr"]
+maintainers = ["vr <rouxv894@gmail.com>"]
+maintainers-logins = ["2K-d"]
+licenses = "MIT"
+website = ""
+tags = []
+
+executables = ["tests"]
+
+[[depends-on]]
+levenshtein_distance = "*"
+
+[[pins]]
+levenshtein_distance = { path='..' }
+
+[[depends-on]]
+aunit = "^25.0.0"
+
+[[depends-on]]
+gnatcov = "^22.0.1"
