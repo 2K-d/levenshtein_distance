@@ -1,12 +1,12 @@
 name = "levenshtein_distance"
 description = "Implementation of levenshtein distance."
-version = "0.1.0-dev"
+version = "1.0.0"
 
-authors = ["vr"]
-maintainers = ["vr <rouxv894@gmail.com>"]
+authors = ["2K-d"]
+maintainers = ["2K-d <contact@vrcode.dev>"]
 maintainers-logins = ["2K-d"]
 licenses = "MIT"
-website = ""
+website = "vrcode.dev"
 tags = ["levenshtein", "distance", "algorithm"]
 
 [[actions]]
