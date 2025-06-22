@@ -14,4 +14,6 @@ package Levenshtein_Distance is
    --   None.
    ---------------------------------------------------------------------------------------
    function Distance (Word1 : String; Word2 : String) return Natural;
+
+   function Ratio (Word1 : String; Word2 : String) return Float;
 end Levenshtein_Distance;

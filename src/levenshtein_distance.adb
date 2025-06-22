@@ -22,4 +22,9 @@ package body Levenshtein_Distance is
       end loop;
       return Distance_Matrix (Word1'Length, Word2'Length);
    end Distance;
+
+   function Ratio (Word1 : String; Word2 : String) return Float is
+   begin
+      return 1.0 - (Float (Distance (Word1, Word2)) / Float (Word1'Length + Word2'Length));
+   end Ratio;
 end Levenshtein_Distance;

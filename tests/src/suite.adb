@@ -24,5 +24,6 @@ package body Suite is
       Assert (Distance ("", "") = 0, "- KO");
       Assert (Distance ("hello", "hello") = 0, "hello-hello KO");
       Assert (Distance ("L", "l") = 1, "L-l KO");
+      Assert (abs (Ratio ("lewenstein", "levenshtein") - 0.9047) < 0.0001, "ratio KO");
    end Run_Test;
 end Suite;
